@@ -1,0 +1,1 @@
+Welcome to the Admonito Generalis Project wiki. Here you will find the documentation of my research methods, the historical context of the Admonito Generalis, and the scholarly tradition, or historiography, of the text.
